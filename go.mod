@@ -1,6 +1,6 @@
 module github.com/candrewlee14/webman
 
-go 1.18
+go 1.22
 
 require (
 	github.com/AlecAivazis/survey/v2 v2.3.4
@@ -18,7 +18,7 @@ require (
 )
 
 require (
-	github.com/andybalholm/brotli v1.0.4 // indirect
+	github.com/andybalholm/brotli v1.2.7 // indirect
 	github.com/dsnet/compress v0.0.2-0.20210315054119-f66993602bf5 // indirect
 	github.com/gdamore/encoding v1.0.1 // indirect
 	github.com/gdamore/tcell/v2 v2.7.4 // indirect
